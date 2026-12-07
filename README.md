@@ -6,7 +6,7 @@ A curated directory of email marketing, newsletter and marketing-automation plat
 
 - [E-commerce Email (3)](#e-commerce-email)
 - [Email Builders & Templates (2)](#email-builders--templates)
-- [Email Marketing Platforms (6)](#email-marketing-platforms)
+- [Email Marketing Platforms (7)](#email-marketing-platforms)
 - [Marketing Automation (3)](#marketing-automation)
 - [Newsletter Platforms (4)](#newsletter-platforms)
 - [Open-Source & Self-Hosted (5)](#open-source--self-hosted)
@@ -28,6 +28,7 @@ A curated directory of email marketing, newsletter and marketing-automation plat
 - [AWeber](https://aweber.com/) - Email marketing and automation service for small businesses and creators. Includes drag-and-drop builder and autoresponders. Offers a free plan for up to 500 subscribers. ([Read more](/details/aweber.md)) `Freemium` `Free Plan` `API` `Small Business`
 - [Brevo](https://brevo.com/) - CRM and marketing platform offering email, SMS, and chat. Serves small to mid-sized businesses with automation and transactional messaging. Free plan available with paid upgrades. ([Read more](/details/brevo.md)) `Freemium` `API` `SMS` `CRM`
 - [Constant Contact](https://constantcontact.com/) - Email marketing platform for small businesses and nonprofits. Provides templates, list management, and event marketing tools. Paid plans with a free trial. ([Read more](/details/constant-contact.md)) `Paid` `API` `Small Business` `Event Marketing`
+- [Elma](https://elma.sh/) - Email platform that runs campaigns, automation workflows and transactional sends on one contact graph, with deliverability monitoring, custom sending domains and open/click tracking, plus an API for developers. Free plan with 1,000 emails a month; paid from $5/month. ([Read more](/details/elma.md)) `Freemium` `API` `Automation` `Free Plan` `SaaS`
 - [GetResponse](https://getresponse.com/) - Email marketing and automation platform with landing pages and webinars. Serves small businesses and marketers globally. Offers a free plan and paid tiers. ([Read more](/details/getresponse.md)) `Freemium` `API` `Webinars` `Landing Pages`
 - [Mailchimp](https://mailchimp.com/) - All-in-one marketing platform for email campaigns, audiences, and automation. Suitable for small businesses and enterprises. Offers a free tier and paid plans based on contacts. ([Read more](/details/mailchimp.md)) `Freemium` `API` `Small Business` `CRM`
 - [MailerLite](https://mailerlite.com/) - Email marketing and automation platform with drag-and-drop editor and landing pages. Targets small businesses and creators. Includes a free plan for up to 1,000 subscribers. ([Read more](/details/mailerlite.md)) `Freemium` `Free Plan` `API` `Small Business`
